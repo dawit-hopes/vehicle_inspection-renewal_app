@@ -1,0 +1,42 @@
+# Virtual Environment
+/venv/
+
+# Static files
+/staticfiles/
+
+# Media files
+/media/
+/utils/token.json
+
+# Database
+db.sqlite3
+
+# Secrets and Configurations
+/secrets.json
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+*.pyc
+
+# Logs and Temporary Files
+/logs/
+/tmp/
+
+# Migration Files
+/users/migrations/
+/core/migrations/
+/files/migrations/
+/notification/migrations/
+/vehicle/migrations/
+/documents/migrations/
+makefile
+/pdfs
+
+
+
+
+/static/
+*.log
+.env
+goma-account-key.json
